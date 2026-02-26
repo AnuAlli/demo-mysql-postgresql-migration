@@ -2,7 +2,7 @@
 
 An interactive Streamlit application demonstrating a complete **MySQL to PostgreSQL/Supabase database migration** — with source analysis, automatic schema mapping, live migration simulation, data validation, and Supabase-specific feature configuration.
 
-**[View Live Demo](https://anualli-demo-mysql-postgresql-migration.streamlit.app)**
+**[View Live Demo](https://anualli-demo-mysql-postgresql-migration-app-rtfnbe.streamlit.app)**
 
 ---
 
